@@ -1,0 +1,113 @@
+// checking the length of an array
+// const fruits = ["apple","mango","kiwi"];
+// let length = fruits.length;
+// console.log(fruits);
+
+
+// se the length of an array
+// const fruits = ["apple","mango","kiwi"];
+// fruits.length = 1;
+// console.log(fruits);   
+
+
+// to use string in array
+// const cars = ['bmw','volvo','toyota'];
+// cars.toString;
+// console.log(cars);
+
+
+// we can call an specific element from an array using at and[]
+// const cars = ['bmw','volvo','toyota'];
+// // let car = cars.at(1);    1 way using at
+// let car = cars[1];     2 way using []
+// console.log(car);     
+
+
+// uses of poping delete last one
+// const city = ['mumbai','delhi','kolkata','motipura','london'];
+// city.pop(2);
+// console.log(city);
+
+
+// uses pushing add one in the last
+// const city = ['mumbai','delhi','kolkata','motipura','london']
+// city.push('jhalawar');
+// console.log(city);
+
+
+// Shifting Elements delete first one
+// // Shifting is equivalent to popping, but working on the first element instead of the last.
+// const country = ['india','pak','usa','uk','aus'];
+// country.shift();
+// console.log(country);
+
+
+// // JavaScript Array unshift()  ADD THE NEW ELEMENT AT THE BEGINNING
+// // The unshift() method adds a new element to an array (at the beginning), and "unshifts" older elements:
+// const country = ['india','pak','usa','uk','aus'];
+// country.unshift('china');
+// console.log(country);
+
+
+// Array.isArray() TO FIND OUT AN SPECIFIC ARRAY IS PRESENT OR NOT
+// ECMAScript 5 (JavaScript 2009) added the new method Array.isArray() to JavaScript:
+// const continents = ['asia','europe','north am','south am','australia'];
+// Array.isArray(continents);
+// console.log(Array.isArray(continents));
+// // console.log(Array.isArray);
+
+
+// JavaScript Array delete()
+// const party = ['bjp','cong','aap','cpi','cpim'];
+// delete party[0];
+// console.log(delete party[0]);
+
+
+// JavaScript Array concat()
+// The concat() method creates a new array by merging (concatenating) existing arrays:
+// const boys = ['rohan','jatin','tushar'];
+// const girls = ['riya','piya'];
+// const gang = boys.concat(girls);
+// console.log(gang);
+
+
+// Array copyWithin()
+// The copyWithin() method copies array elements to another position in an array:
+// const fruits = ['banana','apple','kiwi','mango'];
+// fruits.copyWithin(0,1);
+// console.log(fruits.copyWithin(0,1));
+
+
+// // JavaScript Array flat()
+// // ES2019 Introduced the Array flat() method.
+// // The flat() method creates a new array with sub-array elements concatenated to a specified depth.
+// const ar = [[1,2],[3,4],[5,6]];
+// const newar = myarr.flat();
+// console.log(newar);
+
+
+// JavaScript Array flatMap()
+// ES2019 added the Array flatMap() method to JavaScript.
+// The flatMap() method first maps all elements of an array and then creates a new array by flattening the array.
+// const myArr = [1, 2, 3, 4, 5,6];
+// const newArr = myArr.flatMap(x => [x, x * 10]);
+// console.log(newArr);
+
+
+// JavaScript Array slice()
+// The slice() method slices out a piece of an array into a new array:
+// const fruit = ['mango','chicku','kiwi'];
+// const de = fruit.slice(1);
+// console.log(de);
+
+
+// JavaScript Array toSpliced()
+// const months = ["Jan", "Feb", "Mar", "Apr"];
+// const spliced = months.toSpliced(0, 1)
+// console.log(spliced);
+
+
+// JavaScript Array splice()
+// const fruits = ["Banana", "Orange", "Apple", "Mango"];
+// fruits.splice(2, 0, "Lemon", "Kiwi");
+// console.log(fruits.splice(2, 0, "Lemon", "Kiwi"));
