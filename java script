@@ -1,0 +1,221 @@
+// let age = 5;
+// if (age > 18) {
+//   console.log("adult");
+// } else {
+//   console.log("minor");
+// }
+  
+
+// let age= prompt("enter your age");
+// if (age >= 18) {
+//   console.log("adult");
+// }else {
+// console.log("minor");
+// }
+
+
+// let number = prompt (" enter your number");
+// if ( number % 2 ==0) {
+//   console.log("even");
+// }
+// else {
+//   console.log("odd");
+// }
+
+// let number = prompt ("enter your number");
+// if (number > 0 )  {
+//   console.log("positive");
+// } else if (number < 0) {
+//   console.log("negative");
+// } else {
+//   console.log("zero");
+// }
+
+
+// let marks = prompt ("enter marks");
+// if (marks > 90) {
+//   console.log("A");
+// }
+// else if (marks > 80) {
+//   console.log("B");
+// }
+// else if ("marks > 70")  {
+//   console.log("C");
+// } else {
+//   console.log("D");
+// } 
+
+
+// let temp  = prompt ("enter temperature");
+// if (temp > 40) { console.log("hot");
+// } else if (temp > 25) {
+//   console.log( " warm ");
+// } else if (temp > 10) {
+//   console.log("cold");
+// } else {
+//   console.log("freezing");
+// }
+
+
+
+// Function to reverse a string
+// Function to check palindrome (e.g., "madam")
+// Function to count vowels in a string
+// Function to find factorial of a number
+// Function to print numbers from 1 to n
+
+// Write a function to add two numbers.
+// Create a function to find square of a number.
+// Write a function to check if a number is even or odd.
+// Create a function to find the maximum of two numbers.
+// Write a function that returns the length of a string.
+
+// function sum(a,b){
+// return a+b;
+// }
+// sum (4,5);
+// console.log();
+
+// function sum(a, b) {
+//   return a + b;
+// }
+// let x = sum(4, 5);
+
+// console.log(x);
+
+// function evenodd(num){
+//     if( num % 2 === 0 ){
+//        console.log("even");
+
+//     } else{
+//         console.log("odd");
+
+//     }
+// }
+
+// evenodd(4)
+
+// function square(a){
+//     return a * a;
+
+// }
+// let y = square(5);
+// console.log(y);
+
+// function num1(x,y) {
+// if(x>y){
+//     console.log("x is larger")
+// } else {
+//     console.log("y is larger")
+// }
+// }
+// num1(15,56);
+
+// / Write a function that returns the length of a string.
+
+// let str4legth = "lsdknjnjnwelnweljgnlwenglwrn";
+// let length = str4legth.length;
+
+// function text(hello){
+// return text.length;
+// }
+// let t = text(hello);
+// console.log(t);
+
+// function text(hello){
+//   return hello.length;
+// }
+// let t = text("hello");
+// console.log(t);
+
+// function getLength(str) {
+//   return str.length;
+// }
+// console.log(getLength("javaslide"));
+
+// function reversestring(str){
+//     return str.split("").reverse().join("");
+// }
+// let u =  reversestring("hello");
+// console.log(u)
+
+// function pallindrom(str){
+// return str.split("").reverse().join("");
+// }
+// let i = pallindrom("madam");
+// console.log(i)  pallindrome using reverse
+
+// uses of object key.value or obejct.property
+
+// const play = {
+// firstname: "jatin",
+// lastname: "patidar",
+// age: "20"
+// };
+
+// // return play.lastname; // more used than console wala
+// // console.log(play.firstname);
+
+// const person = {
+// player1: "virat",
+// player2: "rohit",
+// player3: "yuvraj",
+// };
+// play.player4 = "sachin";
+// console.log(person.player4);
+
+// const person = {
+//     name1: "sachin",
+//     name2: "jatin",
+//     age: "45"
+// } ;
+// person.age = 65; how to change value after  ending bracket
+// console.log(person.age);
+
+// const people = {
+//     name: "jatin",
+//     class: "1st",
+//     age: "22"
+// };
+// delete people.age;  howto delete
+
+// const person = {
+//   name: "jatin",
+//   surname: "patidar",
+//   class: "1",
+//   age: "20",
+//   fullName: function () {
+//     return this.name + " " + this.surnlet x = this;
+//   },
+// };
+
+// // return personal.age;
+// console.log(person.fullName());   
+
+
+
+// SCOPE GLOBAL FUNCTION AND BLOCK/
+
+
+// let plai = " photo";
+// function myfunction(){
+//     myfunction();
+//    return "i can display"  + plai
+// };
+// console.log(myfunction());    this  proves that global scope can beused anywhere in the code
+
+
+// function hithere(){
+//     let car = "volvo";
+//     console.log(car);
+// };
+// console.log(hithere());    ////  this show that function scope doesnot access the inside one function variable
+
+
+// function myfunction(){
+//   carname = "bmw";
+//   return carname;
+// }
+// console.log(myfunction());   // here i checked that if we not used let const var in declaring variable in function than it is turned into global sope and can be access through all the code
+// but this should not be used as it create so many bugs
+
